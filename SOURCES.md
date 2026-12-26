@@ -17,4 +17,8 @@ Licenses below were read from each repository's GitHub license field on 2026-12-
 | - | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
 | - | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | MIT |
 
-Skills mentioned in the indexes as always-on (ponytail, karpathy-guidelines) are not listed here because I have not checked their repositories.
+Skills mentioned in the indexes as always-on (ponytail, karpathy-guidelines) are used by the creator but do not impact this skill set. Their repositories were not checked in the creation of this skill. `/proposal` is intended to augment the skills listed above, pull relevant ideas from them, and provide a handoff.
+
+Caveats:
+- The skill has not been tested on a machine without the example playbooks installed. It is written to note a missing playbook folder in one line and carry on, but that path is unverified.
+- The `taste-copywriting` and `diagram-design` upstream repositories were identified from a search and a URL in the copied files, and their READMEs were not read. Confirm them before relying on them.
