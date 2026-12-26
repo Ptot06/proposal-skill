@@ -1,9 +1,9 @@
 ---
-name: proposal
-description: 'Gate for any new project or idea: interview the user one question at a time until a written, approved proposal exists, then hand off to build (i-have-adhd style). Use when the user says "I have a new idea", "I want to start a new project", "let us create a new root directory", or anything to that effect, or says /proposal. Do not use for quick one-off tasks or projects that already have an approved proposal.md.'
+Name: Proposal
+Description: 'Gate for any new project or idea: interview the user one question at a time until a written, approved proposal exists, then hand off to build (i-have-adhd style). Use when the user says "I have a new idea", "I want to start a new project", "let us create a new root directory", or anything to that effect, or says /proposal. Do not use for quick one-off tasks or projects that already have an approved proposal.md.'
 ---
 
-# proposal
+# Proposal
 
 Fire before any folder or file is created. The wording need not match; the intent does. If unsure whether it is a new project, ask one short question.
 
