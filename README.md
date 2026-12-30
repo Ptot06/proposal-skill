@@ -10,6 +10,7 @@ It exists for a common failure: you say "here is an idea, run with it", steer wi
 3. **Checklist:** after approval, `proposalChecklist.md` holds tasks with time estimates and tags. Steps that need you are marked `[you]` or `[together]`.
 4. **Building:** it checks tasks off, stops on completed tasks, logs issues and implications, and asks "Park this for later?" when you add an idea mid-build.
 5. **Resuming:** "back to step 3" reads the proposal and checklist and picks up from there.
+6. **Adding a feature:** on a project that already has an approved proposal, `/proposal feature <name>` (or "add a feature") runs a shorter interview that only asks what is new, and writes `feature-proposal-<name>.md` plus its checklist. The original `proposal.md` is never edited. The rules live in `skills/proposal/feature-mode.md`.
 
 It has been run through the full interview, approval, checklist and build handoff on two real projects.
 

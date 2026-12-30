@@ -1,6 +1,6 @@
 ---
-Name: Proposal
-Description: 'Gate for any new project or idea: interview the user one question at a time until a written, approved proposal exists, then hand off to build (i-have-adhd style). Use when the user says "I have a new idea", "I want to start a new project", "let us create a new root directory", or anything to that effect, or says /proposal. Do not use for quick one-off tasks or projects that already have an approved proposal.md.'
+name: proposal
+description: 'Gate for any new project or idea: interview the user one question at a time until a written, approved proposal exists, then hand off to build (i-have-adhd style). Use when the user says "I have a new idea", "I want to start a new project", "let us create a new root directory", or anything to that effect, or says /proposal. Also use to add a feature to a project that already has an approved proposal.md (user says "add a feature", or /proposal feature <name>). Do not use for quick one-off tasks.'
 ---
 
 # Proposal
@@ -18,6 +18,7 @@ Why: the user starts with "here is an idea, run with it", then steers with small
 5. If the user pushes a new idea mid-build, never bolt it in. Ask: "Park this for later?"
    - **Yes:** add it to the proposal's "Parked" list and keep working. Revisit only at a checkpoint.
    - **Unsure or no:** reopen `proposal.md`, work out where it fits, get approval again, update `proposalChecklist.md`, then build.
+   - **A whole new feature** on a project that already has an approved proposal: do not reopen `proposal.md`; use feature mode (last section).
 6. Handoff: when the user says the proposal is approved, write the checklist and the CLAUDE.md Playbooks block (see "Playbooks"), activate i-have-adhd rules, and start at build step 1.
 
 ## Starter questions
@@ -172,3 +173,7 @@ Each tier includes everything above it.
 - `defaults.md` lives in the user's projects root, not in any project or the skill. Its path is the one line kept in memory; check memory first so the user is not asked twice. No path known: ask once, "Where do your projects live?", and save it. If memory is unavailable, ask again.
 - One line per setting (for example `hosting: Cloudflare`). Worth remembering: hosting, language, framework, scope (tier), deployment location, auth providers, APIs or webhooks.
 - Use a saved value before asking. Always ask as confirm-or-switch, never silently assume. Update `defaults.md` when the user answers or switches.
+
+## Adding a feature (feature mode)
+
+Use when the project already has an approved `proposal.md` and the user wants a new feature: "add a feature", "I want to add X to this project", or `/proposal feature <featureName>`. Read `feature-mode.md` in this skill's folder and follow it. If `proposal.md` is missing, it is a new project: use the starter questions instead.
